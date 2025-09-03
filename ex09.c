@@ -1,14 +1,18 @@
-# include <stdio.h>
+#include <stdio.h>
 
-int main(){
-    printf("veuillez entrer un nombre: ");
-    int nombre,i=0;
-    scanf("%d", &nombre);
-    while (nombre != 0)
-    {
-        nombre /= 10;
-        i++;
+int main() {
+    int n, i = 0;
+    printf("Entrez un entier : ");
+    scanf("%d", &n);
+
+    if (n == 0) {
+        i = 1;
+    } else {
+        while (n != 0) {
+            i++;
+            n /= 10;
+        }
     }
-    printf("Le nombre de chiffres est: %d\n", i);
+    printf("Nombre de chiffres : %d\n", i);
     return 0;
 }

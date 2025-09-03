@@ -1,28 +1,28 @@
-# include <stdio.h>
+#include <stdio.h>
 
-int main(){
+int main() {
+    int nbr;
     printf("veuillez entrer un nombre: ");
-    int nombre,sum = 0;
-    scanf("%d", &nombre);
-    for (int i = 0; i <= nombre; i++)
-    {
-        sum = sum + i;
-        printf("%d ",i);
-        if (i != nombre)
-        printf(" + ");
+    scanf("%d", &nbr);
+
+    int sum = 0;
+
+    for (int i = 1; i <= nbr; i++) {
+        sum += i;
+        printf("%d", i);
+        if (i != nbr) printf(" + ");
     }
-    printf(" = %d\n",sum);
-    int i = 0;
+    printf(" = %d\n", sum);
+
     sum = 0;
-    while (i <= nombre)
-    {
-        sum = sum + i;
-        printf("%d ",i);
-        if (i != nombre)
-        printf(" + ");
+    int i = 1;
+    while (i <= nbr) {
+        sum += i;
+        printf("%d", i);
+        if (i != nbr) printf(" + ");
         i++;
     }
-    printf(" = %d\n",sum);
-    
+    printf(" = %d\n", sum);
+
     return 0;
 }

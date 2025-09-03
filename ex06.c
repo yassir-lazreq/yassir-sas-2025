@@ -1,19 +1,13 @@
-# include <stdio.h>
+#include <stdio.h>
 
 int main() {
-    printf("veuillez entrer un nombre: ");
-    int nombre;
-    scanf("%d", &nombre);
-    if (nombre < 2)
-    {
-        printf("Veuillez entrer un nombre entier positif superieur ou egal a 2.\n");
-        return 1;
+    int n, i;
+    printf("Entrez le nombre de pairs a afficher : ");
+    scanf("%d", &n);
+
+    for(i = 2; i <= n; i += 2) {
+        printf("%d ", i);
     }
-    
-    for (int i = 2; i <= nombre; i += 2)
-    {
-        printf("%d\n", i);
-    }
-    
+    printf("\n");
     return 0;
 }

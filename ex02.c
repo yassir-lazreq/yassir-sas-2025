@@ -1,21 +1,18 @@
 #include <stdio.h>
 
 int main() {
-    printf("veuillez entrer un nombre: ");
-    int nombre;
-    scanf("%d", &nombre);
-    int fact = 1;
-    if (nombre == 0)
-    {
-        printf("Le factoriel de 0 est 1\n");
-        return 0;
-    }
-    else
-    {
-        for (int i = 1; i <= nombre; i++) {
+    int n, i;
+    unsigned long long fact = 1; // Utiliser un type plus grand pour la factorielle
+    printf("Entrez un nombre : ");
+    scanf("%d", &n);
+
+    if (n < 0) {
+        printf("La factorielle n'est pas définie pour les nombres négatifs.\n");
+    } else {
+        for(i = 1; i <= n; i++) {
             fact *= i;
         }
-}
-    printf("Le factoriel de %d est %d\n", nombre, fact);
+        printf("%d! = %llu\n", n, fact);
+    }
     return 0;
 }

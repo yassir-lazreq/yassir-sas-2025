@@ -1,16 +1,15 @@
-# include <stdio.h>
+#include <stdio.h>
 
-int main(){
-    printf("veuillez entre un nombre entier: ");
-    int nombre;
-    scanf("%d", &nombre);
-    int reverse = 0;
-    while (nombre != 0)
-    {
-        reverse = reverse * 10 + nombre % 10;
-        nombre /= 10;
+int main() {
+    int n, inverse = 0;
+    printf("Entrez un entier : ");
+    scanf("%d", &n);
+
+    while(n != 0) {
+        inverse = inverse * 10 + n % 10;
+        n /= 10;
     }
 
-    printf("Le nombre inverse est: %d\n", reverse);
+    printf("Nombre inversé : %d\n", inverse);
     return 0;
 }

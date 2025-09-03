@@ -1,13 +1,11 @@
-# include <stdio.h>
+#include <stdio.h>
 
 int main() {
-    printf("veuillez entrer un nombre: ");
-    int nombre;
-    scanf("%d", &nombre);
-    for (int i = 0; i <= 10; i++)
-    {
-        printf("%d x %d = %d\n", nombre, i, nombre * i);
+    int n, i;
+    printf("Entrez un nombre : ");
+    scanf("%d", &n);
+    for(i = 1; i <= 10; i++) {
+        printf("%d x %d = %d\n", n, i, n * i);
     }
-    
     return 0;
 }

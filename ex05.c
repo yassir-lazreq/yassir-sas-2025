@@ -1,18 +1,22 @@
-# include <stdio.h>
+#include <stdio.h>
 
-int main (){
-    printf("veuillez entrer la base: ");
-    int base;
+int main() {
+    int base, exposant, i;
+    
+    printf("Entrez la base : ");
     scanf("%d", &base);
-    printf("veuillez entrer l'exposant: ");
-    int exponant;
-    scanf("%d", &exponant);
+    printf("Entrez l'exposant : ");
+    scanf("%d", &exposant);
+    
     int resultat = 1;
-    for (int i = 0; i < exponant; i++)
-    {
-        resultat *= base;
+    if (exposant < 0) {
+        printf("L'exposant est negatif \n");
+    } else {
+        for(i = 1; i <= exposant; i++) {
+            resultat *= base;
+        }
+        printf("%d^%d = %d\n", base, exposant, resultat);
     }
 
-    printf("la puissance de %d a l'exposant %d est %d \n", base, exponant, resultat);
     return 0;
 }
